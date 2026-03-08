@@ -8,7 +8,7 @@ python-multipart==0.0.22
 sqlalchemy==2.0.47
 asyncpg==0.29.0
 psycopg2-binary==2.9.11
-alembic==1.13.1
+alembic==1.18.4
 
 # Pydantic
 pydantic==2.12.5
