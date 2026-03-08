@@ -5,7 +5,7 @@ gunicorn==23.0.0
 python-multipart==0.0.22
 
 # Database
-sqlalchemy==2.0.47
+sqlalchemy==2.0.48
 asyncpg==0.29.0
 psycopg2-binary==2.9.11
 alembic==1.13.1
